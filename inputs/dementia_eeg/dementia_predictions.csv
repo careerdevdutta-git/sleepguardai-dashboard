@@ -1,0 +1,13 @@
+subject_id,predicted_group,probability_AD,probability_FTD,probability_CN,model_version
+sub-001_DEMO,AD,0.8039,0.1606,0.0355,xgb-ds004504-demo-v0.1
+sub-002_DEMO,AD,0.5582,0.2894,0.1524,xgb-ds004504-demo-v0.1
+sub-003_DEMO,FTD,0.3081,0.3842,0.3077,xgb-ds004504-demo-v0.1
+sub-004_DEMO,AD,0.8084,0.1073,0.0843,xgb-ds004504-demo-v0.1
+sub-005_DEMO,FTD,0.0445,0.6256,0.33,xgb-ds004504-demo-v0.1
+sub-006_DEMO,FTD,0.1809,0.4311,0.388,xgb-ds004504-demo-v0.1
+sub-007_DEMO,FTD,0.152,0.8193,0.0287,xgb-ds004504-demo-v0.1
+sub-008_DEMO,FTD,0.387,0.4508,0.1622,xgb-ds004504-demo-v0.1
+sub-009_DEMO,CN,0.0486,0.0789,0.8725,xgb-ds004504-demo-v0.1
+sub-010_DEMO,CN,0.0281,0.2318,0.7401,xgb-ds004504-demo-v0.1
+sub-011_DEMO,CN,0.1328,0.0249,0.8423,xgb-ds004504-demo-v0.1
+sub-012_DEMO,CN,0.0642,0.1496,0.7863,xgb-ds004504-demo-v0.1

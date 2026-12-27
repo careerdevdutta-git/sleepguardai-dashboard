@@ -1,0 +1,12 @@
+{
+  "data_status": "Demo data",
+  "project": "SleepGuardAI - Student 1 Sleep EEG (Synthetic Demo)",
+  "dataset": "Sleep-EDF Expanded (Synthetic Schema Demo)",
+  "dataset_version": "demo-v1.0",
+  "run_id": "SLEEP-DEMO-20261223",
+  "created_at": "2026-12-23",
+  "pipeline_version": "sleep-pipe-v0.1",
+  "model_version": "rf-sleep-baseline-v0.1",
+  "label_definition": "AASM 5-class (Wake, N1, N2, N3, REM) aligned to 30s epochs",
+  "validation_protocol": "Subject-wise 5-fold CV (synthetic demo placeholder)"
+}

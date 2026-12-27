@@ -1,0 +1,9 @@
+feature,importance_mean,importance_sd
+theta_alpha_ratio_posterior,0.092,0.015
+relative_alpha_occipital,0.081,0.014
+relative_theta_temporal,0.074,0.012
+spectral_entropy_frontal,0.058,0.011
+peak_alpha_frequency_Hz,0.051,0.009
+hjorth_mobility_parietal,0.039,0.008
+relative_delta_frontal,0.033,0.007
+beta_theta_ratio_central,0.025,0.006
