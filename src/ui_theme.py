@@ -19,7 +19,7 @@ def inject_custom_css() -> None:
     """Apply clean MedTech visual styling using safe custom classes."""
     css = (
         "<style>"
-        ".block-container {padding-top: 1.15rem; padding-bottom: 1.8rem; max-width: 1320px;}"
+        ".block-container {padding-top: 3rem; padding-bottom: 1.8rem; max-width: 1320px;}"
         "[data-testid='stHeaderActionElements'] {display: none !important;}"
         "section[data-testid='stSidebar'] [data-testid='stSidebarContent'] {padding-top: 1.1rem;}"
         "section[data-testid='stSidebar'] div[role='radiogroup'] label {"
