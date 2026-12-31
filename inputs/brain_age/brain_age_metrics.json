@@ -1,0 +1,20 @@
+{
+  "mode": "full",
+  "n_subjects": 78,
+  "n_recordings": 153,
+  "cv_folds": 5,
+  "age_min": 25.0,
+  "age_max": 101.0,
+  "mae_raw": 10.31,
+  "rmse_raw": 13.16,
+  "pearson_r_raw": 0.808,
+  "r2_raw": 0.649,
+  "mae_bias_corrected_gap": 8.29,
+  "rmse_bias_corrected_gap": 11.33,
+  "residual_std": 11.34,
+  "ci_95_half_width": 22.23,
+  "bag_age_correlation": -0.055,
+  "bias_slope_mean": 0.7228,
+  "bias_intercept_mean": 16.381,
+  "ridge_alpha_median": 44.984
+}

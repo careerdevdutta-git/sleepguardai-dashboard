@@ -1,0 +1,36 @@
+feature,feature_label,standardized_coef,abs_coef,direction
+pz_n3_delta_rel,Pz-Oz N3 Relative Delta Power,-2.7943,2.7943,Lower with older brain age
+fpz_rem_theta_alpha_ratio,Fpz-Cz REM Theta/Alpha Ratio,-2.7252,2.7252,Lower with older brain age
+fpz_n3_delta_beta_ratio,Fpz-Cz N3 Delta/Beta Ratio,-2.3007,2.3007,Lower with older brain age
+fpz_rem_theta_rel,Fpz-Cz REM Relative Theta Power,-2.1545,2.1545,Lower with older brain age
+fpz_n2_sigma_log,Fpz-Cz N2 Log Sigma Power,-2.045,2.045,Lower with older brain age
+fpz_n2_sigma_rel,Fpz-Cz N2 Relative Sigma (Spindle) Power,-1.8968,1.8968,Lower with older brain age
+fpz_nrem_spec_entropy,Fpz-Cz NREM Spectral Entropy,-1.8869,1.8869,Lower with older brain age
+fpz_nrem_sigma_log,Fpz-Cz NREM Log Sigma Power,-1.7424,1.7424,Lower with older brain age
+waso_min,Wake After Sleep Onset (min),1.6587,1.6587,Higher with older brain age
+pct_w,Wake Percentage (%),1.5928,1.5928,Higher with older brain age
+sleep_efficiency_pct,Sleep Efficiency (%),-1.5928,1.5928,Lower with older brain age
+fpz_n2_theta_rel,Fpz-Cz N2 Relative Theta Power,-1.563,1.563,Lower with older brain age
+fpz_n2_delta_rel,Fpz-Cz N2 Relative Delta Power,1.5389,1.5389,Higher with older brain age
+transitions_per_hr,Stage Transitions / hr,1.4663,1.4663,Higher with older brain age
+pct_n2,N2 Sleep (%),-1.4365,1.4365,Lower with older brain age
+fpz_nrem_beta_log,Fpz-Cz NREM Log Beta Power,1.2562,1.2562,Higher with older brain age
+pct_rem,REM Sleep (%),-1.1914,1.1914,Lower with older brain age
+pct_n3,N3 Slow-Wave Sleep (%),-1.1529,1.1529,Lower with older brain age
+pct_n1,N1 Light Sleep (%),1.1391,1.1391,Higher with older brain age
+fpz_n3_delta_log,Fpz-Cz N3 Log Delta Power,-1.0458,1.0458,Lower with older brain age
+fpz_n3_beta_rel,Fpz-Cz N3 Relative Beta Power,0.9336,0.9336,Higher with older brain age
+fpz_rem_alpha_rel,Fpz-Cz REM Relative Alpha Power,0.8313,0.8313,Higher with older brain age
+fpz_n3_delta_rel,Fpz-Cz N3 Relative Delta Power,-0.7555,0.7555,Lower with older brain age
+pz_n2_sigma_rel,Pz-Oz N2 Relative Sigma Power,-0.7509,0.7509,Lower with older brain age
+fpz_nrem_delta_log,Fpz-Cz NREM Log Delta Power,-0.7206,0.7206,Lower with older brain age
+fpz_n2_slowing_ratio,Fpz-Cz N2 (Delta+Theta)/(Alpha+Beta),-0.6269,0.6269,Lower with older brain age
+pz_w_alpha_rel,Pz-Oz Wake Relative Alpha Power,0.5469,0.5469,Higher with older brain age
+n3_to_n2_ratio,N3 / N2 Duration Ratio,-0.508,0.508,Lower with older brain age
+rem_to_nrem_ratio,REM / NREM Duration Ratio,-0.4723,0.4723,Lower with older brain age
+fpz_n2_beta_rel,Fpz-Cz N2 Relative Beta Power,0.4204,0.4204,Higher with older brain age
+fpz_rem_beta_rel,Fpz-Cz REM Relative Beta Power,0.4108,0.4108,Higher with older brain age
+sol_min,Sleep Onset Latency (min),0.3961,0.3961,Higher with older brain age
+pz_rem_theta_rel,Pz-Oz REM Relative Theta Power,0.3574,0.3574,Higher with older brain age
+fpz_n2_alpha_rel,Fpz-Cz N2 Relative Alpha Power,0.2998,0.2998,Higher with older brain age
+tst_min,Total Sleep Time (min),0.1712,0.1712,Higher with older brain age

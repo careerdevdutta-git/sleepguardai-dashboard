@@ -1,0 +1,16 @@
+{
+  "module": "brain_age_eeg",
+  "status": "experimental_research_only",
+  "dataset": "PhysioNet Sleep-EDF Database Expanded v1.0.0 (Sleep Cassette)",
+  "license": "Open Data Commons Attribution License v1.0 (ODC-By 1.0)",
+  "model_family": "Standardized RidgeCV Regression (with Median Imputation)",
+  "cv_strategy": "5-fold GroupKFold grouped by subject_id (participant-independent)",
+  "age_bias_calibration": "Linear fold-safe correction fitted strictly inside each training fold",
+  "channels_used": [
+    "EEG Fpz-Cz",
+    "EEG Pz-Oz"
+  ],
+  "n_features": 35,
+  "generated_utc": "2026-12-31T17:34:20+00:00",
+  "disclaimer": "Research prototype only. Brain-age estimates are derived strictly from Sleep-EDF healthy-adult overnight EEG and never from dementia labels. Not for clinical use."
+}
