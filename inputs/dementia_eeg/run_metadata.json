@@ -1,12 +1,12 @@
 {
   "data_status": "Demo data",
-  "project": "SleepGuardAI - Student 2 Dementia EEG (Synthetic Demo)",
-  "dataset": "OpenNeuro ds004504 (Synthetic Schema Demo)",
-  "dataset_version": "demo-v1.0",
-  "run_id": "DEM-DEMO-20261223",
-  "created_at": "2026-12-23",
-  "pipeline_version": "dementia-pipe-v0.1",
-  "model_version": "xgb-ds004504-demo-v0.1",
-  "label_definition": "AD (36) / FTD (23) / CN (29) resting-state eyes-closed EEG",
-  "validation_protocol": "5-fold Stratified Subject-Level CV (synthetic demo placeholder)"
+  "project": "SleepGuardAI - Student 2 Dementia EEG (Synchronized 78-Subject Demo)",
+  "dataset": "OpenNeuro ds004504 (78-Subject Synthetic Schema Demo)",
+  "dataset_version": "demo-v2.0",
+  "run_id": "DEM-DEMO-78S",
+  "created_at": "2027-01-01",
+  "pipeline_version": "dementia-pipe-v0.2",
+  "model_version": "xgb-ds004504-demo-v0.2",
+  "label_definition": "AD (32) / FTD (20) / CN (26) resting-state eyes-closed EEG (separate cohort)",
+  "validation_protocol": "5-fold Stratified Subject-Level CV (78 subjects - synthetic demo)"
 }
