@@ -47,19 +47,34 @@ brain_age_meta, brain_age_metrics = load_brain_age_metadata_and_metrics(BRAIN_AG
 overall_status = get_status_label(sleep_meta or dementia_meta or brain_age_meta)
 
 render_sidebar_brand()
-page = st.sidebar.radio(
-    "Navigation",
-    [
-        "Overview",
-        "Sleep Analysis",
-        "EEG Signals",
-        "Dementia-Associated EEG",
-        "Brain Age (Experimental)",
-        "Reports",
-        "About",
-    ],
-    label_visibility="collapsed",
-)
+
+NAV_ITEMS = [
+    ("Overview", ":material/dashboard:"),
+    ("Sleep Analysis", ":material/bedtime:"),
+    ("EEG Signals", ":material/monitoring:"),
+    ("Dementia-Associated EEG", ":material/neurology:"),
+    ("Brain Age (Experimental)", ":material/science:"),
+    ("Reports", ":material/description:"),
+    ("About", ":material/info:"),
+]
+
+if "active_page" not in st.session_state:
+    st.session_state["active_page"] = "Overview"
+
+for label, icon in NAV_ITEMS:
+    is_active = st.session_state["active_page"] == label
+    if st.sidebar.button(
+        label,
+        key=f"nav_{label}",
+        icon=icon,
+        type="primary" if is_active else "tertiary",
+        width="stretch",
+    ):
+        st.session_state["active_page"] = label
+        st.rerun()
+
+page = st.session_state["active_page"]
+
 render_sidebar_footer()
 
 render_app_header(overall_status)
@@ -93,8 +108,18 @@ def render_overview() -> None:
     c1, c2, c3, c4 = st.columns(4)
     with c1:
         if sleep_res.is_valid:
-            n_sub = sleep_res.df["subject_id"].nunique()
-            render_kpi_card("Sleep EEG Epochs", f"{len(sleep_res.df):,}", f"{n_sub} subjects (30s epochs)", "#2563EB", "#EFF6FF", "#1D4ED8")
+            n_rec = sleep_res.df["subject_id"].nunique()
+            n_sub = (
+                sleep_res.df["participant_id"].nunique()
+                if "participant_id" in sleep_res.df.columns
+                else n_rec
+            )
+            sub_txt = (
+                f"{n_sub} subj · {n_rec} nights (30s)"
+                if n_sub != n_rec
+                else f"{n_sub} subjects (30s epochs)"
+            )
+            render_kpi_card("Sleep EEG Epochs", f"{len(sleep_res.df):,}", sub_txt, "#2563EB", "#EFF6FF", "#1D4ED8")
         else:
             render_kpi_card("Sleep EEG Epochs", "Awaiting data", "Sleep-EDF input missing", "#2563EB", "#F1F5F9", "#475569")
     with c2:
