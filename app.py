@@ -46,8 +46,6 @@ dementia_meta, _ = load_json_safe(DEMENTIA_DIR / "run_metadata.json")
 brain_age_meta, brain_age_metrics = load_brain_age_metadata_and_metrics(BRAIN_AGE_DIR)
 overall_status = get_status_label(sleep_meta or dementia_meta or brain_age_meta)
 
-render_sidebar_brand()
-
 NAV_ITEMS = [
     ("Overview", ":material/dashboard:"),
     ("Sleep Analysis", ":material/bedtime:"),
@@ -61,22 +59,26 @@ NAV_ITEMS = [
 if "active_page" not in st.session_state:
     st.session_state["active_page"] = "Overview"
 
-for label, icon in NAV_ITEMS:
+
+def _select_page(target_page: str) -> None:
+    st.session_state["active_page"] = target_page
+
+
+render_sidebar_brand()
+for idx, (label, icon) in enumerate(NAV_ITEMS):
     is_active = st.session_state["active_page"] == label
-    if st.sidebar.button(
+    st.sidebar.button(
         label,
-        key=f"nav_{label}",
+        key=f"nav_{idx}",
         icon=icon,
         type="primary" if is_active else "tertiary",
         width="stretch",
-    ):
-        st.session_state["active_page"] = label
-        st.rerun()
-
-page = st.session_state["active_page"]
-
+        on_click=_select_page,
+        args=(label,),
+    )
 render_sidebar_footer()
 
+page = st.session_state["active_page"]
 render_app_header(overall_status)
 
 
